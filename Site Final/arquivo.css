@@ -1,0 +1,585 @@
+header {
+    position: fixed;
+    background-color: #000;
+    top: 0;
+    width: 1000px;
+    margin-left: 123px;
+    margin-right: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    height: 66px;
+    z-index: 1001;
+    
+}
+#cabecalho  nav  ul li {
+    display: inline-block; 
+    margin-left: 33px;
+    margin-right: 60px;
+    padding-top: -100px;
+    font-size: 17px;
+    color: white;    
+}
+nav a {
+    color:darkgrey;
+    text-decoration: none;
+}
+nav a:hover{
+    cursor: pointer;
+    color:white;
+
+}
+nav a:active{
+    color: blue;
+}
+#fundo {
+    top:-10px;
+    margin-top: -10px;
+    margin-left: -100px;
+    width: 1357px;
+    height:200px;
+    background-size: cover;
+    background-size: 100% 100%;
+
+}
+
+
+
+
+
+
+#bemvindo {
+    text-align: center;
+    font-size: 60px;
+    margin-left: 122px;
+}
+#descricaoa {
+    text-align: center;
+    font-size: 35px;
+    margin-left: 100px;
+    margin-top: -170px;
+
+}
+#princesa{
+    margin-top: 120px;
+    margin-bottom: 10px;
+    margin-left: 15px;
+    width: 330px;
+    height: 419px;
+}
+#premain{
+    display: inline-block; 
+    margin-left: 33px;
+    margin-right: 60px;
+    padding-top: -100px;
+    font-size: 34px;
+}
+#homeullia #home #homeul .d {
+    display: inline-block; 
+    margin-left: 33px;
+    margin-right: 60px;
+    padding-top: -100px;
+    font-size: 30px;
+    color: darkgrey;
+}
+#home .e {
+    text-decoration: none;
+    color:darkgrey;
+}
+#home .e:hover{
+    cursor: pointer;
+    color: black;
+}
+#enjoy {
+    text-align: center;
+    font-size: 70px;
+    margin-left: 90px;
+    margin-top: -530px;
+}
+#descricaoenjoy {
+    text-align: center;
+    font-size: 35px;
+    margin-left:160px;
+    margin-top: -40px;
+}
+#pekka {
+    width: 339px;
+    height: 320px;
+    margin-left: 753px;
+    margin-top: -40px;
+}
+#divisaoa {
+    margin-top: 8px;
+    margin-left: -100px;
+    margin-right: -120px;
+}
+
+
+#linhatitlenot {
+    margin-left: -1000px;
+    margin-right: -5px;
+}
+#titlenot {
+    font-size: 70px;
+    text-align: center;
+    margin-left: -35px;
+}
+#ha {
+    font-size: 37px;
+    margin-top: 130px;
+    margin-left: 150px;   
+}
+#dataa {
+    font-size: 24px;
+    margin-top: -20px;
+    margin-left: 150px; 
+}
+#imga {
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    margin-top: 10px;
+}
+#pa {
+    margin-left: 150px;
+    font-size: 18px;
+}
+#linka {
+    margin-left: 150px;
+    font-size: 28px;
+    text-decoration: none;
+    color: darkgrey;
+}
+#linka:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+
+#hb {
+    float: right;
+    margin-top:-635px;
+    font-size: 37px;
+    margin-right:200px ;
+}
+#datab {
+    font-size: 24px;
+    margin-top: -500px;
+    margin-right: 310px;
+    float: right;
+}
+
+#imgb {
+    width: 400px;
+    height: 300px;
+    margin-left: 707px;
+    margin-right: 144px;
+    margin-top: -477px;
+    float: right;
+}
+#pb {
+    float: right;
+    font-size: 18px;
+    margin-top: -154px;
+    margin-right: 198px;
+}
+#linkb {
+    float: right;
+    text-decoration: none;
+    color: darkgrey;
+    margin-top: -36px;
+    font-size: 28px;
+    margin-right: 423px;
+}
+#linkb:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+
+#hc {
+    font-size: 37px;
+    margin-top: 130px;
+    margin-left: 150px
+}
+#datac {
+    font-size: 24px;
+    margin-top: -20px;
+    margin-left: 150px; 
+}
+#imgc {
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    margin-top: 10px;
+}
+#pc {
+    margin-left: 150px;
+    font-size: 18px;
+}
+#linkc {
+    margin-left: 150px;
+    font-size: 28px;
+    text-decoration: none;
+    color: darkgrey;
+}
+#linkc:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+
+#hd {
+    float: right;
+    margin-top:-544px;
+    font-size: 37px;
+    margin-right:260px ;
+}
+#datad {
+    font-size: 24px;
+    margin-top: -438px;
+    margin-right: 320px;
+    float: right;
+}
+#imgd {
+    width: 400px;
+    height: 300px;
+    margin-left: 707px;
+    margin-right: 144px;
+    margin-top: -410px;
+    float: right;
+} 
+#pd {
+    float: right;
+    font-size: 18px;
+    margin-top: -90px;
+    margin-right: 230px;
+}
+#linkd {
+    float: right;
+    text-decoration: none;
+    color: darkgrey;
+    margin-top: -36px;
+    font-size: 28px;
+    margin-right: 423px;
+}
+#linkd:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+#he {
+    font-size: 37px;
+    margin-top: 130px;
+    margin-left: 150px
+}
+#datae {
+    font-size: 24px;
+    margin-top: -20px;
+    margin-left: 150px;
+}
+#imge {
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    margin-top: 10px
+} 
+#pe{
+    margin-left: 150px;
+    font-size: 18px;
+}
+#linke{
+    margin-left: 150px;
+    font-size: 28px;
+    text-decoration: none;
+    color: darkgrey;
+}
+#linke:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+#hf {
+    float: right;
+    margin-top:-600px;
+    font-size: 37px;
+    margin-right:170px ;
+}
+#dataf {
+    font-size: 24px;
+    margin-top: -500px;
+    margin-right: 310px;
+    float: right;
+}
+#imgf {
+    width: 400px;
+    height: 300px;
+    margin-left: 707px;
+    margin-right: 144px;
+    margin-top: -477px;
+    float: right;
+} 
+#pf {
+    float: right;
+    font-size: 18px;
+    margin-top: -154px;
+    margin-right: 340px;
+}
+#linkf {
+    float: right;
+    text-decoration: none;
+    color: darkgrey;
+    margin-top: -30px;
+    font-size: 28px;
+    margin-right: 423px;
+}
+#linkf:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+#hg {
+    font-size: 37px;
+    margin-top: 130px;
+    margin-left: 150px
+}
+#datag {
+    font-size: 24px;
+    margin-top: -20px;
+    margin-left: 150px;
+}
+#imgg {
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    margin-top: 10px
+} 
+#pg {
+    margin-left: 150px;
+    font-size: 18px;
+}
+#linkg {
+    margin-left: 150px;
+    font-size: 28px;
+    text-decoration: none;
+    color: darkgrey;
+}
+#linkg:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+#hh {
+    float: right;
+    margin-top:-580px;
+    font-size: 37px;
+    margin-right:100px ;
+}
+#datah {
+    font-size: 24px;
+    margin-top: -450px;
+    margin-right: 310px;
+    float: right;
+}
+#imgh {
+    width: 400px;
+    height: 300px;
+    margin-left: 707px;
+    margin-right: 144px;
+    margin-top: -434px;
+    float: right;
+} 
+#ph {
+    float: right;
+    font-size: 18px;
+    margin-top: -120px;
+    margin-right: 230px;
+}
+#linkh {
+    float: right;
+    text-decoration: none;
+    color: darkgrey;
+    margin-top: -35px;
+    font-size: 28px;
+    margin-right: 423px;
+}
+#linkh:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+#hi {
+    font-size: 37px;
+    margin-top: 130px;
+    margin-left: 150px
+}
+#datai{
+    font-size: 24px;
+    margin-top: -20px;
+    margin-left: 150px;
+}
+#imgi {
+    width: 400px;
+    height: 300px;
+    margin-left: 150px;
+    margin-top: 10px
+} 
+#pi{
+    margin-left: 150px;
+    font-size: 18px
+}
+#linki {
+     margin-left: 150px;
+    font-size: 28px;
+    text-decoration: none;
+    color: darkgrey;
+}
+#linki:hover {
+    cursor: pointer;
+    color: black;
+}
+
+
+
+
+#hj {
+    float: right;
+    margin-top:-500px;
+    font-size: 37px;
+    margin-right:240px ; 
+}
+#dataj {
+    font-size: 24px;
+    margin-top: -420px;
+    margin-right: 310px;
+    float: right;
+}
+#imgj {
+    width: 400px;
+    height: 300px;
+    margin-left: 707px;
+    margin-right: 144px;
+    margin-top: -411px;
+    float: right
+} 
+#pj {
+    float: right;
+    font-size: 18px;
+    margin-top: -100px;
+    margin-right: 105px;
+}
+#linkj {
+    float: right;
+    text-decoration: none;
+    color: darkgrey;
+    margin-top: -33px;
+    font-size: 28px;
+    margin-right: 423px
+}
+#linkj:hover {
+    cursor: pointer;
+    color: black;
+}
+
+#conclusion{
+    text-align: center;
+    font-size: 50px;
+}
+
+
+#abtstitle {
+    text-align: center;
+    font-size: 58px;
+    margin-top: 80px;  
+}
+#titleabts {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 55px;
+}
+#duvida {
+    margin-left: 710px;
+    width: 400px;
+    height: 478px;
+}
+#descritionabts {
+    font-size: 28px;
+    text-align: left;
+    margin-top: -425px;
+    margin-left: 132px;
+}
+#dtwo {
+    font-size:28px ;
+    text-align: left;
+    margin-top: 20px;
+    margin-left: 132px;
+}
+#pretitlenw {
+    font-size: 66px;
+    text-align: center;
+}
+#psb {
+    font-size: 55px;
+    text-align: center;
+    margin-right:-340px;
+    margin-top: 60px;
+}
+#pricipe{
+    width: 450px;
+    height: 650px;
+    margin-top: -200px;
+    
+}
+#sb {
+    text-align: center;
+    font-size: 70px;
+    color: darkgrey;
+    margin-left:640px;
+    text-decoration: none;
+}
+#sb:hover {
+    cursor: pointer;
+    color: black;
+}
+#rdp {
+    background-color: black;
+    color: black;
+    margin-left: -100px;
+    margin-right: -40px;
+    margin-top: -20px;    
+}
+#rdtitle{
+    text-align: center;
+    font-size: 55px;
+}
+.icrdp {
+    text-align: center;
+    font-size: 19px;
+    color: white;
+}
+h3 {
+    text-align: center;
+    font-size: 19px;
+    color: white;
+}
+#manut {
+    text-align: center;
+    font-size: 50px;
+}

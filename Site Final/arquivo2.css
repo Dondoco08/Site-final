@@ -1,0 +1,173 @@
+
+#vt {
+    text-align: center;
+    font-size: 55px;
+    color: darkgrey;
+    margin-left: 350px;
+    text-decoration: none;
+}
+#vt:hover {
+    cursor: pointer;
+    color: black;
+}
+#titlepagb {
+    text-align: center;
+    font-size: 55px;
+    color: black;
+    margin-left: 350;
+}
+#rei_livro{
+    width: 700px;
+    height: 700px;
+    float: left;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+#aaa {
+    text-align: left;
+    font-size: 35px;
+    color: darkgrey;
+    margin-left: 20px;
+    text-decoration: none;
+}
+#aaa:hover {
+    cursor: pointer;
+    color: black;
+}
+#bbb {
+    text-align: left;
+    font-size: 35px;
+    color: darkgrey;
+    margin-left: 20px;
+    
+    text-decoration: none;
+}
+#bbb:hover {
+    cursor: pointer;
+    color: black;
+}
+#ccc{
+    text-align: left;
+    font-size: 35px;
+    color: darkgrey;
+    margin-left: 20px;
+  
+    text-decoration: none;
+}
+#ccc:hover {
+    cursor: pointer;
+    color: black;
+}
+#three_a{
+    margin-top: 200px;
+    margin-left: 790px;
+    font-size: 100px;
+
+}
+#divi {
+    margin-top: 219px;
+}
+#titleh {
+   margin-top: 60px;
+   text-align: center;
+   font-size: 55px;
+}
+#titlei {
+    margin-top: 40px;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 400px;
+}
+#ppi {
+    font-size: 28px;
+    font-style: italic;
+    text-align: left;
+}
+#aai {
+    font-size: 40px;
+    text-align: center;
+    text-decoration: none;
+    color: darkgrey;
+    margin-left: 500px;
+    margin-bottom: -100px;
+}
+#aai:hover{
+    cursor: pointer;
+    color: black;
+}
+#imgii{
+    width: 350px;
+    height: 350px;
+    text-align: center;
+    margin-left: 430px;
+}
+
+#titlej {
+    margin-top: 10px;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 400px;
+}
+#titlek {
+    margin-top: 40px;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 325px;
+}
+#ppj {
+    font-size: 28px;
+    font-style: italic;
+    text-align: left;
+}
+#aaj {
+    font-size: 40px;
+    text-align: center;
+    text-decoration: none;
+    color: darkgrey;
+    margin-left: 525px;
+}
+#aaj:hover{
+    cursor: pointer;
+    color: black;
+}
+#imgjj {
+    width: 410px;
+    height: 350px;
+    text-align: center;
+    margin-left: 400px;
+}
+
+#titlel{
+    margin-top: 40px;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 470px;
+}
+#titlem {
+    margin-top: 40px;
+    text-align: left;
+    font-size: 40px;
+    margin-left: 290px;
+}
+#ppk {
+    font-size: 28px;
+    font-style: italic;
+    text-align: left;
+}
+#aak{
+    font-size: 40px;
+    text-align: center;
+    text-decoration: none;
+    color: darkgrey;
+    margin-left: 525px;
+}
+#aak:hover{
+    cursor: pointer;
+    color: black;
+}
+#imgkk {
+    width: 500px;
+    height: 350px;
+    text-align: center;
+    margin-left: 380px;
+}
